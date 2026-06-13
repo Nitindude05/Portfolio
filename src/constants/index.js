@@ -148,44 +148,55 @@ const techStackIcons = [
 const expCards = [
     {
         review:
-            "Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
-        imgPath: "/images/exp1.png",
+            "Strong foundation in Java and backend development principles with focus on object-oriented design and clean architecture.",
+        // imgPath: "/images/exp3.png",
+        logoPath: "/images/JavaLogo.jpg",
+        title: "Java Developer",
+        // date: "2021 - 2022",
+        responsibilities: [
+            "Worked extensively with core Java concepts including OOP principles.",
+            "Practiced data structures and collections framework.",
+            "Implemented exception handling and file handling mechanisms.",
+            "Developed console-based applications to strengthen logic building.",
+            "Improved problem-solving skills through algorithmic practice.",
+            "Followed clean coding standards and modular programming approach.",
+        ],
+    },
+    {
+        review:
+            "Focused on building modern, high-performance user interfaces with strong attention to scalability, authentication flows, and smooth user experience.",
+        // imgPath: "/images/exp1.png",
         logoPath: "/images/logo1.png",
         title: "Frontend Developer",
-        date: "January 2023 - Present",
+        // date: "2023 - Present",
         responsibilities: [
-            "Developed and maintained user-facing features for the Hostinger website.",
-            "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-            "Optimized web applications for maximum speed and scalability.",
+            "Developed responsive and reusable UI components using React.",
+            "Implemented protected routes and authentication flows using JWT.",
+            "Integrated REST APIs with proper state management.",
+            "Optimized performance by reducing unnecessary re-renders.",
+            "Built modern UI with GSAP animations and interactive elements.",
+            "Designed fully responsive, mobile-first layouts.",
         ],
     },
     {
         review:
-            "Adrian’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
-        imgPath: "/images/exp2.png",
+            "Designed and developed end-to-end full stack applications with secure authentication, scalable backend architecture, and seamless frontend-backend integration.",
+        // imgPath: "/images/exp2.png",
         logoPath: "/images/logo2.png",
         title: "Full Stack Developer",
-        date: "June 2020 - December 2023",
+        // date: "2022 - Present",
         responsibilities: [
-            "Led the development of Docker's web applications, focusing on scalability.",
-            "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-            "Contributed to open-source projects that were used with the Docker ecosystem.",
+            "Built complete MERN stack applications with authentication and authorization.",
+            "Designed secure backend APIs using Express and JWT.",
+            "Implemented centralized error handling and middleware validation.",
+            "Structured scalable folder architecture for frontend and backend.",
+            "Connected MongoDB with optimized schema design.",
+            "Deployed production-ready full-stack applications.",
         ],
     },
-    {
-        review:
-            "Adrian’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
-        imgPath: "/images/exp3.png",
-        logoPath: "/images/logo3.png",
-        title: "React Native Developer",
-        date: "March 2019 - May 2020",
-        responsibilities: [
-            "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-            "Improved app performance and user experience through code optimization and testing.",
-            "Coordinated with the product team to implement features based on feedback.",
-        ],
-    },
+    
 ];
+
 
 const expLogos = [
     {

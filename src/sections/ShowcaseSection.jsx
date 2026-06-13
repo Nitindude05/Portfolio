@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
+import TitleHeader from "../components/TitleHeader";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -18,6 +19,7 @@ const AppShowcase = () => {
             { opacity: 0 },
             { opacity: 1, duration: 1.5 }
         );
+    
 
         // Animations for each app showcase
         const cards = [rydeRef.current, libraryRef.current, ycDirectoryRef.current];
@@ -46,7 +48,11 @@ const AppShowcase = () => {
     return (
         <div id="work" ref={sectionRef} className="app-showcase">
             <div className="w-full">
-                <div className="showcaselayout">
+                <TitleHeader className="mb-10"
+                    title="Project Showcase"
+                    sub="🚀 Explore My Projects – Showcasing Innovation and Impact"
+                    /><br/><br/>
+                <div className="showcaselayout">         
                     <div ref={rydeRef} className="first-project-wrapper">
                         <div className="image-wrapper">
                             <img src="/images/project1.png" alt="Ryde App Interface" />
